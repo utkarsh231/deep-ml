@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-19T09:31:59.624Z",
+  "generated_at": "2026-11-20T13:56:11.338Z",
   "items": {
     "problem:18": {
       "kind": "problem",
@@ -442,6 +442,19 @@
       "last_pushed_at": "2026-11-19T09:31:58.969Z",
       "language": "python",
       "lines": 62
+    },
+    "problem:1262": {
+      "kind": "problem",
+      "id": "1262",
+      "title": "Identity Preference Optimization (IPO) Loss",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1262",
+      "path": "problems/1262-identity-preference-optimization-ipo-loss",
+      "first_solved_at": "2026-11-20T13:56:10.634Z",
+      "last_pushed_at": "2026-11-20T13:56:10.634Z",
+      "language": "python",
+      "lines": 33
     }
   }
 }
